@@ -1,0 +1,129 @@
+{
+  "skill_description": "XXD Panel 485｜Diagonal-Split Stipple: keeps the photo above and redraws its subject below as a simplified large form on a full-bleed tilted two-tone field, with a bright geometric colour field spilling from one area. Ultra-fine black ink lines sit unfilled across the diagonal split, paired with hard-edge flat fills and stippled fades; hues follow the photo at high-key value, contrasting a pale upper ground with a vivid lower one. Centred with even margins, book-spine type adds a concrete top-left title over a short rule and label note, a top-right circular badge, and a fresh bottom-left double-line archive code, any language, Chinese in simplified characters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-485 or asks for diagonal-split stipple art or fine-line colour-block illustration from a photo.",
+  "short_description": "斜切点彩：把照片主体画成极细透底墨线，落在斜切撞色双域与点彩渐隐里",
+  "zh-CN": {
+    "name": "斜切点彩",
+    "tagline": "把照片主体画成极细透底墨线，落在斜切撞色双域与点彩渐隐里。",
+    "look": "上半留着原照片的真实摄影风貌，里面的物件、动作、地点和光线都还是拍摄时的样子。下半换成斜切双色域上的当代线面撞色插画：把照片里的主体提炼概括成大形，从局部溢出几何亮色场，用极细墨线、硬边平涂和疏密点画渐隐画成，透底单线覆在斜界之上显形，色场由实转虚、点彩消融进底色里；色相跟着照片变，明度保持高调，上方的柔调浅底撞上下方的高纯鲜亮底色，洁净通透、轻盈雀跃。整张以微斜的对角线做骨架，主体居中、重心落在中下，斜切底色满版出血、铺满下半画面，图文四周留出清楚匀齐的页边距和宽裕负空间，空处不添任何装饰。文字像书脊上的字，轻重跟着照片定，排成非对称均衡：左上用照片里的具体物件、动作或地点作标题，细短线下配展签注释、不写感悟；右上是环形微字徽标；左下是双线圆角竖框，每张另起档案编号；语种不限，用到中文时一律用简体。",
+    "traits": [
+      "斜切撞色双色域",
+      "极细透底墨线",
+      "硬边平涂与点彩渐隐",
+      "高调明快强对比",
+      "展签标题与环形徽标",
+      "双线竖框档案编号"
+    ],
+    "good": [
+      "轮廓清楚、能概括成大形的单个主体：人像、戴帽的小狗、单枝花、高脚酒杯、红色墨镜",
+      "带一处鲜亮色彩、适合拉出撞色场的照片：亮色单车、鲜花、彩衣人物、糖果色静物",
+      "线条和结构利落的日常角落与剪影：窗边浴缸、巷口单车、晚霞下的一排棕榈树",
+      "背景比较杂乱、想收干净只留主体的照片，环境会被简化成透底细线和大片留白"
+    ],
+    "poor": [
+      "需要暗黑低沉影调、做旧厚重质感，或保留写实明暗与立体阴影的需求",
+      "主体很小、人挤成一片，或没有清楚轮廓可提炼的杂乱大场面",
+      "想在空白处多添装饰花纹、改写抒情感悟，或固定用某一种颜色的需求",
+      "不想要斜切满版色底，只想要纯白底小图标或全幅照片的需求"
+    ]
+  },
+  "en": {
+    "name": "Diagonal-Split Stipple",
+    "tagline": "Redraws the subject in ultra-fine open ink lines over a diagonally split colour field with stippled fades.",
+    "look": "The upper half keeps the photograph as it was taken, so the objects, actions, place and natural light stay intact. The lower half becomes a contemporary line-and-colour-block illustration on a diagonally split two-tone field: the subject is distilled into a simplified large form with a geometric bright colour field spilling from a focal area, drawn in ultra-fine black ink lines, hard-edge flat fills and dense-to-sparse stippled fades so unfilled transparent monoline contours sit cleanly across the diagonal boundary while the colour field dissolves from solid fill into fading stipples over the ground; hues shift with the photo at a locked high-key value, contrasting a soft pale upper ground against a vivid lower ground for a clean, translucent, light and upbeat feel. Built on a gently tilted diagonal skeleton, the subject sits centred with visual weight in the lower middle, the split ground runs full-bleed across the lower half, and artwork and type hold clear, even margins with generous negative space and nothing added to empty areas. Lettering reads like book-spine type whose weight follows the photo, arranged in asymmetric balance: a top-left title naming a concrete object, action or place above a thin short rule and an exhibition-label note with no platitudes, a top-right circular micro-text badge, and a bottom-left double-line rounded vertical frame holding a fresh archive code for each image; text can be in any language, using simplified characters when Chinese is chosen.",
+    "traits": [
+      "Diagonally split colour field",
+      "Ultra-fine open ink lines",
+      "Flat fills and stippled fade",
+      "High-key vivid contrast",
+      "Exhibition title and circular badge",
+      "Double-line vertical archive code"
+    ],
+    "good": [
+      "A single subject with a clear silhouette that simplifies into a bold form: a portrait, a dog in a beanie, a single stem, a coupe glass, red sunglasses",
+      "Photos with a vivid focal colour to spill into the lower field: a bright bicycle, fresh blooms, colourful clothing, vibrant still lifes",
+      "Everyday corners and silhouettes with crisp lines: a sunlit bathtub by arched windows, a bicycle in an alley, a row of palms at dusk",
+      "Photos with busy backgrounds where you want a clean focus, since the surroundings simplify into open lines and generous empty space"
+    ],
+    "poor": [
+      "Requests for dark, moody low-key lighting, heavy weathered textures, or realistic shading and deep shadows",
+      "Crowded scenes or tiny, indistinct subjects with no clear silhouette to distil into a large form",
+      "Requests to decorate the empty space, add sentimental reflections, or lock every photo to the same fixed colours",
+      "Requests to skip the full-bleed diagonal colour ground in favour of a tiny icon on plain white or a full photograph"
+    ]
+  },
+  "ja": {
+    "name": "斜め二色の点彩",
+    "tagline": "写真の主体を極細の墨線にまとめ、斜め二色の鮮やかな地と点彩の消え際へ置きます。",
+    "look": "上半分は撮られたままの写真で、写っている物や動き、場所や光がそのまま残ります。下半分は斜めに分けた二色地の上で線と面を対比させた挿絵になり、写真の主体を大きな形にまとめながら局所から幾何学的な明るい色面をあふれさせ、極細の墨線、くっきりした平塗り、密から疎へ薄れる点描によって、中身を抜いた単線が斜めの境目をまたいで浮かび、色面は濃い塗りから細かい点彩へとほどけて地に溶け込みます。色合いは写真に合わせて変わりつつ全体を明るいハイキーに揃え、上の柔らかな淡い地と下の鮮やかな高彩度の地が澄んで軽やかに響き合い、わずかに傾いた対角線を骨格に主体を中央・重心を中下に置いて、地は下半分いっぱいまで広げながらも絵と文字の周囲には揃った余白と広い空きを残し、空きには装飾を足しません。文字は本の背表紙のような佇まいで写真に合わせて強弱を整え、左上に写真の具体的な物・動き・場所から取った題と細い短い罫線、感想を書かない展示ラベル風の注釈、右上に円形の極小文字バッジ、左下に二重線の角丸縦枠に作品ごとに新しいアーカイブ番号を配して非対称の均衡を作り、言語は自由、中国語を使うときは簡体字にします。",
+    "traits": [
+      "斜めに分けた二色地",
+      "極細の透かし墨線",
+      "平塗りと点彩の消え際",
+      "ハイキーで鮮やかな対比",
+      "展示ラベルの題と円形バッジ",
+      "二重線縦枠のアーカイブ番号"
+    ],
+    "good": [
+      "輪郭がはっきりし大きな形にまとめやすい単体：人物、ニット帽の犬、一輪の花、カクテルグラス、赤いサングラス",
+      "下半分へ広げる鮮やかな差し色がある写真：明るい色の自転車、花、鮮やかな服の人物、カラフルな静物",
+      "線や輪郭がすっきりした日常の場面やシルエット：窓辺の浴槽、路地裏の自転車、夕空に並ぶヤシの木",
+      "背景が煩雑で主体だけすっきり見せたい写真（周囲を透かし細線と広い余白へ整理します）"
+    ],
+    "poor": [
+      "暗く沈んだローキー調、重厚で古びた質感、写実的な陰影や立体感を求める場合",
+      "人が密集している場面や、主体が小さすぎて大きな形にまとめられない写真",
+      "余白に飾りを描き足したい、情緒的な感想を入れたい、毎回同じ固定色にしたい場合",
+      "裁ち落としの斜め色地を使わず、白地に小さな印だけ、あるいは写真のまま残したい場合"
+    ]
+  },
+  "ko": {
+    "name": "사선 분할 점묘",
+    "tagline": "사진 속 주체를 아주 가는 먹선으로 그려 비스듬히 나뉜 두 색 바탕과 번지는 점묘 위에 올립니다.",
+    "look": "위쪽은 찍힌 그대로의 사진이라 그 안의 사물, 동작, 장소와 자연광이 온전히 남습니다. 아래쪽은 비스듬히 나뉜 두 색 바탕 위의 선과 면이 대비되는 일러스트로, 사진 속 주체를 큰 형태로 단순화하고 한 부분에서 기하학적인 밝은 색면이 번져 나오게 하며, 아주 가는 검은 먹선과 경계가 또렷한 평면 채색, 촘촘하다가 성글게 옅어지는 점묘로 그려 속이 빈 단일 선이 사선 경계 위로 선명하게 드러나고 색면은 단단한 채움에서 흩어지는 점으로 바탕에 스며듭니다. 색상은 사진에 따라 달라지되 전체 명도는 밝은 하이키로 맞춰 위의 부드럽고 옅은 바탕과 아래의 선명하고 채도 높은 바탕이 맑고 경쾌하게 대비되며, 살짝 기운 대각선을 뼈대로 주체는 가운데, 무게중심은 중하단에 두고, 나뉜 바탕은 아래쪽 끝까지 가득 채우되 그림과 글자 둘레에는 고른 여백과 넉넉한 빈 공간을 남기고 빈자리에는 장식을 더하지 않습니다. 글자는 책등의 글자처럼 사진에 맞춰 무게를 조절해 비대칭 균형을 이루며, 왼쪽 위에는 사진의 구체적인 사물·동작·장소에서 가져온 제목과 가는 짧은 선, 감상을 쓰지 않는 전시 라벨식 주석을 두고, 오른쪽 위에는 둥근 미세 글자 배지, 왼쪽 아래에는 이중선 둥근 세로 틀 안에 작품마다 새로 매긴 아카이브 번호를 넣으며, 언어는 자유롭고 중국어를 쓸 때는 반드시 간체자를 씁니다.",
+    "traits": [
+      "사선 분할 두 색 바탕",
+      "아주 가는 속 빈 먹선",
+      "평면 채색과 옅어지는 점묘",
+      "밝고 선명한 하이키 대비",
+      "전시 라벨 제목과 원형 배지",
+      "이중선 세로 틀 아카이브 번호"
+    ],
+    "good": [
+      "윤곽이 분명해 큰 형태로 정리하기 좋은 단일 주체: 인물, 모자 쓴 강아지, 꽃 한 송이, 칵테일잔, 빨간 선글라스",
+      "아래쪽 색면으로 펼칠 선명한 포인트 색이 있는 사진: 밝은 색 자전거, 생화, 화사한 옷차림, 색감이 분명한 정물",
+      "선과 구조가 깔끔한 일상 풍경과 실루엣: 창가 욕조, 골목의 자전거, 노을 앞 야자수 줄",
+      "배경이 어수선해 주체만 깔끔하게 살리고 싶은 사진(주변을 가는 선과 넉넉한 여백으로 덜어냅니다)"
+    ],
+    "poor": [
+      "어둡고 무거운 로우키 분위기, 낡고 두꺼운 질감, 사실적인 명암과 입체 그림자를 원하는 경우",
+      "사람이 빼곡히 몰렸거나 주체가 너무 작아 큰 윤곽으로 추려내기 어려운 복잡한 장면",
+      "빈 공간에 장식을 덧붙이거나 감성적인 문구를 넣고 싶고, 모든 사진을 같은 고정 색으로 맞추고 싶은 경우",
+      "화면을 가득 채우는 사선 색바탕 대신 흰 바탕 위의 작은 아이콘이나 사진 그대로의 마감을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "القطع المائل والتنقيط",
+    "tagline": "يعيد رسم العنصر بخطوط حبر دقيقة مفتوحة فوق حقل مائل بلونين مع تلاشي تنقيط ساطع.",
+    "look": "يبقى النصف العلوي الصورة كما التُقطت، فتظل الأشياء والحركات والمكان والضوء الطبيعي على حالها. أما النصف السفلي فيتحول إلى رسم خطي ولوني معاصر فوق حقل مائل من لونين، يختزل العنصر الأساسي في هيئة كبيرة مبسّطة يفيض من جزء منها حقل لوني هندسي ساطع، بخطوط حبر سوداء بالغة الدقة وتلوين مسطّح حادّ الحواف وتنقيط يتدرّج من الكثيف إلى المتباعد، فتستقر الخطوط المفردة الشفافة فوق الحدّ المائل بوضوح بينما يذوب الحقل اللوني من ملء مصمت إلى نقاط متلاشية فوق الأرضية. تتبدل الدرجات اللونية تبعاً للصورة مع ثبات الإضاءة العالية، فيتواجه الحقل العلوي الفاتح الناعم مع الحقل السفلي الزاهي عالي التشبع في تباين صافٍ خفيف ومبهج، ويقوم التكوين على هيكل قطري مائل قليلاً يتوسّطه العنصر بثقل بصري في الوسط السفلي، وتمتد الأرضية المقسومة إلى كامل الحواف بينما تحافظ الرسوم والنصوص على هوامش واضحة مستوية وفراغ سلبي رحب بلا أي زخارف في المساحات الخالية. وتُكتب النصوص بهيئة حروف كعب الكتب يتبع ثقلها طبيعة الصورة في توازن غير متماثل: في أعلى اليسار عنوان مأخوذ من شيء أو حركة أو مكان محدد في الصورة فوق خط قصير رفيع وملاحظة كبطاقة معرض بلا عبارات وجدانية، وفي أعلى اليمين شارة دائرية بنص دقيق، وفي أسفل اليسار إطار عمودي مزدوج الخط مستدير الزوايا يحمل رمز أرشيف جديداً لكل صورة، بأي لغة، وبالحروف الصينية المبسطة متى استُعملت الصينية.",
+    "traits": [
+      "حقل مائل متباين بلونين",
+      "خطوط حبر دقيقة شفافة",
+      "تلوين مسطّح وتنقيط متلاشٍ",
+      "تباين عالي الإضاءة وزاهٍ",
+      "عنوان معرض وشارة دائرية",
+      "رمز أرشيف بإطار عمودي مزدوج"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط يسهل اختزاله في هيئة كبيرة: بورتريه، كلب بقبعة محبوكة، زهرة مفردة، كأس كوكتيل، نظارة شمسية حمراء",
+      "صور فيها لون بؤري زاهٍ يفيض في الحقل السفلي: دراجة بلون مشرق، زهور نضرة، ملابس زاهية، طبيعة صامتة ملوّنة",
+      "زوايا يومية وظلال ذات خطوط نظيفة: حوض استحمام قرب نوافذ مقوّسة، دراجة في زقاق، صف نخيل عند الغسق",
+      "صور ذات خلفية مزدحمة تريد تنقيتها لإبراز العنصر، إذ تُختزل البيئة إلى خطوط شفافة وفراغ رحب"
+    ],
+    "poor": [
+      "طلب إضاءة داكنة قاتمة أو ملمس متآكل ثقيل أو تظليل واقعي وظلال عميقة",
+      "مشاهد مزدحمة أو عناصر صغيرة غامضة بلا محيط واضح يمكن اختزاله في هيئة كبيرة",
+      "طلب إضافة زخارف في الفراغ أو كتابة خواطر وجدانية أو تثبيت الألوان نفسها لكل الصور",
+      "طلب الاستغناء عن الأرضية اللونية المائلة الممتدة للحواف لصالح أيقونة صغيرة على أبيض خالص أو صورة كاملة"
+    ]
+  }
+}
